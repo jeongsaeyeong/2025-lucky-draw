@@ -1,0 +1,60 @@
+button,
+a {
+    cursor: pointer;
+    background-color: var(--none);
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    overflow-x: hidden;
+    overflow-y: scroll;
+    width: 375px;
+    min-height: 857px;
+    height: 100vh;
+    padding: 45px 0;
+    margin: 0 auto;
+    background-color: #FFFCDE;
+}
+
+::-webkit-scrollbar {
+    display: none;
+}
+
+.none {
+    display: none !important;
+}
+
+input {
+    outline: none;
+}
+
+button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+::placeholder {
+    color: #C9C9C9;
+}
+
+select {
+    outline: none;
+}
+
+//공통 텍스트
+.text {
+    font-weight: 600;
+    font-size: 14px;
+    letter-spacing: -1.1%;
+    line-height: 150%;
+}
+
+button {
+    cursor: pointer;
+}
